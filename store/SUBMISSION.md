@@ -1,6 +1,6 @@
 # Microsoft Edge 加载项商店提交草稿
 
-> 状态：v0.1.5 已同步公开 GitHub，尚未提交 Microsoft Edge 加载项商店；提交情况见文末「发布记录」。公开发布前已删除未打码的旧本地历史并重建干净仓库。
+> 状态：v0.1.5 已同步公开 GitHub，并已提交 Microsoft Edge 加载项商店；Partner Center 当前状态为 **In review**，正式上架仍需等待审核。提交情况见文末「发布记录」。
 
 ## 账户与包
 
@@ -67,12 +67,13 @@
 4. 在快捷面板关闭“推荐标题”开关，页面标题应恢复两行截断；右栏宽度不变。再次打开应恢复上次的展开方式。
 5. 测试无需登录或特殊账号。扩展不请求网络，不收集测试数据。
 
-## 提交前要解决
+## 已完成的提交
 
 1. 最终名称已定为「右侧推荐栏宽度与标题自定义」，公开仓库与 v0.1.5 包已就绪。
-2. 由账户所有者登录 Partner Center，完成注册与协议确认；这一步可能要求邮箱验证、人机验证或付费/地区限制确认，不能代点。
-3. 上传 zip，确认 Store listing 的名称和短描述，填完 Description、logo、可选截图与隐私 URL。
-4. 填写认证测试说明并点击 Publish，等待审核。文档说明审核最长约 7 个工作日。
+2. 账户所有者已完成个人开发者账户注册及验证。
+3. 已上传 v0.1.5 zip，Partner Center 显示包验证通过（Version 0.1.5，Permissions: storage）。
+4. 已填写 Availability（Public，241/241 markets）、Properties（Productivity，GitHub 网站与 Issues）、Privacy（不收集用户数据、无远程代码、隐私政策 URL）以及 Store listing（中文介绍与 300×300 logo）。
+5. 已点击 Publish 提交审核；Partner Center 的 Extension overview 当前显示 **In review**，预计最长 7 个工作日内回复。
 
 ## 版权与非官方声明
 
@@ -83,4 +84,5 @@
 ## 发布记录
 
 - GitHub：2026-12-30 推送到公开仓库 <https://github.com/fiao-wo/bili-web-enhancer>，`main` 分支首个公开提交 `b690436656f76d04d642b9d853e839320c8d377e`（35 个文件，包含脱敏截图与干净的公开历史）；v0.1.5 发布包 SHA-256 `75B89412BF9CA2146A898C453BA3A5A13F4E2A48164CFD53AC1E1F747AFA1BA7`。发布包未包含本文件，因此记录状态更新不改变包的哈希。
-- Microsoft Edge 加载项商店：尚未提交；待账户所有者登录 Partner Center 后填写提交时间、产品 ID 与商店状态。
+- Microsoft Edge 加载项商店：2026-12-30 已提交 v0.1.5 供认证审核；Partner Center 状态 **In review**，预计最长 7 个工作日。Product ID：`3c54996c-cd9e-418b-b89d-940d7eb44157`；Store ID：`0RDCKFWPSWZF`；CRX ID：`mnlbampjojgbpfplphgdbfcbpdobanap`。上架后才会生成商店 URL；正式上架前不能宣传为已上架。
+- 说明：提交的 zip 与 GitHub 起始提交中的 README 写于提交前；这份发布记录和仓库 README 的 In review 状态是提交后追加的文档信息，不影响扩展运行代码，也不改变已提交包的 SHA-256。
