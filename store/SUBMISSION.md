@@ -1,6 +1,6 @@
 # Microsoft Edge 加载项商店提交草稿
 
-> 状态：v0.1.5 材料准备完成；提交情况见文末「发布记录」。公开发布前已删除未打码的旧本地历史并重建干净仓库。
+> 状态：v0.1.5 已同步公开 GitHub，尚未提交 Microsoft Edge 加载项商店；提交情况见文末「发布记录」。公开发布前已删除未打码的旧本地历史并重建干净仓库。
 
 ## 账户与包
 
@@ -26,13 +26,13 @@
 
 - Remote code：**No**。扩展是无外部依赖的原生 JavaScript；不注入远程脚本，不连接任何服务器，不使用统计或分析。
 - 收集的数据：无。只有用户自己的设置在本地存储；不包含个人身份信息、健康信息、财务信息、认证信息、个人通信、位置、浏览历史等。
-- 隐私政策：仓库里的 [PRIVACY.md](../PRIVACY.md)。提交时填入该文件公开后的可访问 URL；如果没有公开 URL，应先发布到 GitHub 再填。
+- 隐私政策：<https://github.com/fiao-wo/bili-web-enhancer/blob/main/PRIVACY.md>（仓库内 [PRIVACY.md](../PRIVACY.md) 的公开链接）。
 
 ### 分类与支持
 
 - Category：Productivity（效率）
-- Support：GitHub Issues（仓库发布后填写）
-- Website：可留空或填 GitHub 仓库
+- Support：<https://github.com/fiao-wo/bili-web-enhancer/issues>
+- Website：<https://github.com/fiao-wo/bili-web-enhancer>
 - Mature content：No
 
 ### 中文（zh-CN）商店描述草案
@@ -57,7 +57,7 @@
 | 小宣传图 | 440×280，可选 | — | 可选，未制作 |
 | 大宣传图 | 1400×560，可选 | — | 可选，未制作 |
 | 截图 | 640×480 或 1280×800，最多 6 张，可选 | README 配图为 1000×950 设置页与 2400×1350 页面测量截图，不满足商店尺寸；真实页面图的第三方内容已打码 | 若提交商店，建议另录 1280×800 截图，只展示自制设置页或经确认可公开的素材 |
-| 隐私政策 URL | 如收集信息则必需 | `PRIVACY.md` | 公开仓库后获取 URL |
+| 隐私政策 URL | 如收集信息则必需 | <https://github.com/fiao-wo/bili-web-enhancer/blob/main/PRIVACY.md> | 已随 v0.1.5 公开 |
 
 ## 认证测试说明草案
 
@@ -69,7 +69,7 @@
 
 ## 提交前要解决
 
-1. 最终名称已定为「右侧推荐栏宽度与标题自定义」。
+1. 最终名称已定为「右侧推荐栏宽度与标题自定义」，公开仓库与 v0.1.5 包已就绪。
 2. 由账户所有者登录 Partner Center，完成注册与协议确认；这一步可能要求邮箱验证、人机验证或付费/地区限制确认，不能代点。
 3. 上传 zip，确认 Store listing 的名称和短描述，填完 Description、logo、可选截图与隐私 URL。
 4. 填写认证测试说明并点击 Publish，等待审核。文档说明审核最长约 7 个工作日。
@@ -82,4 +82,5 @@
 
 ## 发布记录
 
-- 待实际提交后填写：提交时间、Partner Center 产品 ID、商店状态、GitHub 提交与仓库 URL。
+- GitHub：2026-12-30 推送到公开仓库 <https://github.com/fiao-wo/bili-web-enhancer>，`main` 分支首个公开提交 `b690436656f76d04d642b9d853e839320c8d377e`（35 个文件，包含脱敏截图与干净的公开历史）；v0.1.5 发布包 SHA-256 `75B89412BF9CA2146A898C453BA3A5A13F4E2A48164CFD53AC1E1F747AFA1BA7`。发布包未包含本文件，因此记录状态更新不改变包的哈希。
+- Microsoft Edge 加载项商店：尚未提交；待账户所有者登录 Partner Center 后填写提交时间、产品 ID 与商店状态。
