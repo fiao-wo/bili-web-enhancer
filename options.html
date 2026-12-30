@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>推荐栏自定义 · 设置</title>
+  <link rel="icon" href="icons/icon32.png">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-top">
+        <p class="eyebrow"><img src="icons/icon32.png" alt="" width="22" height="22">网页增强 · Edge 扩展</p>
+        <span class="version">v0.1.5</span>
+      </div>
+      <h1>右侧推荐栏，<span>按你的习惯来。</span></h1>
+      <p class="lead">调整播放页右侧推荐栏的宽度和标题展示。改动会立即应用到已打开的 B 站标签页。</p>
+    </header>
+
+    <main class="panel">
+      <section class="group group-width" aria-labelledby="widthHeading">
+        <header class="group-head">
+          <span class="group-icon" aria-hidden="true">↔</span>
+          <div>
+            <h2 id="widthHeading">右侧推荐栏宽度</h2>
+            <p>调整推荐栏宽度；与标题是否完整显示互不影响。</p>
+          </div>
+        </header>
+
+        <div class="presets" id="presets" role="radiogroup" aria-label="右栏宽度方案"></div>
+
+        <details class="custom" id="customDetails">
+          <summary>自定义宽度（px）</summary>
+          <div class="custom-body">
+            <div class="custom-copy">
+              <label for="customWidth">像素宽度（px）</label>
+              <p>240–640 px，仅在窗口达到所选宽度方案的生效阈值时应用。</p>
+            </div>
+            <input id="customWidth" type="number" min="240" max="640" step="1" inputmode="numeric" autocomplete="off" aria-label="自定义右栏宽度，单位像素">
+          </div>
+        </details>
+      </section>
+
+      <section class="group group-title" aria-labelledby="titleHeading">
+        <header class="group-head">
+          <span class="group-icon icon-text" aria-hidden="true">Aa</span>
+          <div>
+            <h2 id="titleHeading">推荐标题</h2>
+            <p>只处理右侧推荐视频的标题；与推荐栏宽度互不影响。</p>
+          </div>
+        </header>
+
+        <div class="title-body">
+          <div class="title-row">
+            <div>
+              <h3>完整显示推荐标题</h3>
+              <p>关闭后恢复 B 站原本的两行截断；右栏宽度仍单独生效。</p>
+            </div>
+            <label class="switch">
+              <input id="titleEnabled" type="checkbox" role="switch">
+              <span class="track" aria-hidden="true"></span>
+              <span class="sr-only">完整显示推荐标题</span>
+            </label>
+          </div>
+
+          <div class="title-mode" id="titleModeRow">
+            <label for="titleMode">
+              标题显示方式
+              <span class="hint" id="titleModeHint">「始终展开」直接看全文；「悬停时展开」让列表更紧凑。</span>
+            </label>
+            <select id="titleMode">
+              <option value="always">始终展开</option>
+              <option value="hover">悬停 / 键盘聚焦时展开</option>
+            </select>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-foot">
+      <button id="resetButton" type="button">恢复默认设置</button>
+      <p>设置只保存在这台电脑的 Edge 中，不会上传网络。</p>
+      <span class="save-status" id="saveStatus" role="status" aria-live="polite"></span>
+    </footer>
+  </div>
+
+  <script src="src/shared.js"></script>
+  <script src="src/options.js"></script>
+</body>
+</html>

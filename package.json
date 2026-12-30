@@ -1,0 +1,9 @@
+{
+  "name": "bili-web-enhancer",
+  "version": "0.1.5",
+  "private": true,
+  "description": "Microsoft Edge MV3 extension: customize the desktop video recommendation sidebar width and title expansion.",
+  "scripts": {
+    "test": "node --test tests/manifest.test.cjs tests/shared.test.cjs tests/popup.test.cjs"
+  }
+}

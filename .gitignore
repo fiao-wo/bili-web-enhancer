@@ -1,0 +1,8 @@
+dist/
+dev/*.log
+dev/*.txt
+dev/*.css
+dev/*.png
+dev/extension-probe-report.json
+__pycache__/
+*.tmp

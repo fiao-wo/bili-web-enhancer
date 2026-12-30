@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>推荐栏自定义 · 快捷面板</title>
+  <link rel="icon" href="icons/icon32.png">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-icon" src="icons/icon48.png" alt="" width="40" height="40">
+        <div>
+          <p class="eyebrow">网页增强 · Edge 扩展</p>
+          <h1>右侧推荐栏</h1>
+        </div>
+      </div>
+      <span class="save-pill" id="saveStatus" role="status" aria-live="polite"></span>
+    </header>
+
+    <p class="lead">宽度和标题分开控制，改动立即生效。</p>
+
+    <section class="group" aria-labelledby="widthHeading">
+      <div class="control-row">
+        <div class="control-label">
+          <h2 id="widthHeading">推荐栏宽度</h2>
+          <button class="toggle" id="widthSwitch" type="button" role="switch" aria-checked="false" aria-labelledby="widthHeading" aria-controls="widthSelect">
+            <span class="toggle-knob" aria-hidden="true"></span>
+          </button>
+        </div>
+        <span class="select-wrap">
+          <select class="picker" id="widthSelect" aria-label="推荐栏宽度方案" disabled>
+            <option value="native">原版比例</option>
+            <option value="light">轻量加宽 · 440 px</option>
+            <option value="comfort">舒适宽栏 · 520 px</option>
+            <option value="large">超大宽栏 · 600 px</option>
+            <option value="unlimited">无上限 · 随窗口伸展</option>
+            <option value="custom" id="widthCustomOption" hidden>自定义</option>
+          </select>
+          <span class="select-chevron" aria-hidden="true"></span>
+        </span>
+      </div>
+      <p class="control-hint" id="widthCurrent">已关闭，恢复 B 站原版宽度比例。</p>
+    </section>
+
+    <section class="group" aria-labelledby="titleHeading">
+      <div class="control-row">
+        <div class="control-label">
+          <h2 id="titleHeading">推荐标题</h2>
+          <button class="toggle" id="titleSwitch" type="button" role="switch" aria-checked="true" aria-labelledby="titleHeading" aria-controls="titleSelect">
+            <span class="toggle-knob" aria-hidden="true"></span>
+          </button>
+        </div>
+        <span class="select-wrap">
+          <select class="picker" id="titleSelect" aria-label="推荐标题展开方式">
+            <option value="always">完整展开</option>
+            <option value="hover">指针展开</option>
+            <option value="off" hidden>已关闭</option>
+          </select>
+          <span class="select-chevron" aria-hidden="true"></span>
+        </span>
+      </div>
+      <p class="control-hint" id="titleCurrent">已开启，长标题直接展开全文。</p>
+    </section>
+
+    <button class="advanced" id="advancedButton" type="button">
+      <span>更多宽度方案与标题样式</span>
+      <span class="advanced-link">完整设置 <span aria-hidden="true">→</span></span>
+    </button>
+  </main>
+
+  <script src="src/shared.js"></script>
+  <script src="src/popup.js"></script>
+</body>
+</html>

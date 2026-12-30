@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "右侧推荐栏宽度与标题自定义",
+  "short_name": "推荐栏自定义",
+  "version": "0.1.5",
+  "description": "调整哔哩哔哩桌面网页版右侧推荐栏的宽度，并可独立选择推荐视频标题的展开方式。",
+  "author": "-覅我- / fiao-wo",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["storage"],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "action": {
+    "default_title": "打开推荐栏快捷面板",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.bilibili.com/*"],
+      "js": ["src/shared.js", "src/content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
